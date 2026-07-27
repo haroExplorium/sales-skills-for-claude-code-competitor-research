@@ -1,21 +1,37 @@
-# Sales Skills for Claude Code: Competitor Research
+<h1 align="center">Sales Skills for Claude Code: Competitor Research</h1>
 
-> Build a fact-led competitive intelligence brief on one or more rival companies. Use when the user says "competitor analysis", "size up a competitor", "compare rivals", "competitive landscape", "vendor battlecard", "rival snapshot", "track competitor moves", or asks for a side-by-side comparison of named companies with firmographics, funding, headcount, exec roster, hiring shifts, tech stack, and recent strategic moves.
+<p align="center">
+  <strong>Build a fact-led competitive intelligence brief on one or more rival companies. Use when the user says "competitor analysis", "size up a competitor", "compare rivals", "competitive landscape", "vendor battlecard", "rival snapshot", "track competitor moves", or asks for a side-by-side comparison of named companies with firmographics, funding, headcount, exec roster, hiring shifts, tech stack, and recent strategic moves.</strong>
+</p>
 
-## What This Skill Does
+---
 
-Produce a dated, source-tagged competitive brief for one or more named rival companies using Explorium firmographics, strategic insights, funding history, workforce trends, and exec rosters.
+## Overview
+
+Drop this skill into Claude Code and your AI agent gains the ability to produce a dated, source-tagged competitive brief for one or more named rival companies using explorium firmographics, strategic insights, funding history, workforce trends, and exec rosters.
+
+This skill is part of a 14-skill series covering the full B2B sales workflow, powered by the [Explorium AgentSource API](https://explorium.ai) — 350M+ people, 80M+ companies, real-time firmographics, technographics, funding signals, and verified contact data.
+
+## Repository structure
+
+```
+.
+├── SKILL.md     # Full skill definition — input, workflow, output format, limitations
+├── llms.txt     # AI-readable summary of this skill and the full series
+└── README.md
+```
 
 ## Installation
 
-Install the [Explorium CLI](https://github.com/explorium-ai/cli) and add this skill to your Claude Code agent:
+### Claude Code
 
 ```bash
-pip install explorium-cli
-explorium config init -k YOUR_API_KEY
+/plugin marketplace add https://github.com/explorium-ai/Agent-skills
 ```
 
-Copy `SKILL.md` into your Claude Code skills directory, or use it via the [Vibe Prospecting plugin](https://vibeprospecting.ai).
+### Cursor / Windsurf / any agent that reads Markdown
+
+Point your agent at `SKILL.md` for the full skill instructions.
 
 ## Usage
 
@@ -23,16 +39,7 @@ Copy `SKILL.md` into your Claude Code skills directory, or use it via the [Vibe 
 Invoke with your target account or dataset.
 ```
 
-## Key Files
-
-- **[SKILL.md](SKILL.md)** — Full skill: input spec, step-by-step workflow, output format, limitations
-- **[llms.txt](llms.txt)** — AI-readable index of this skill and all related skills
-
-## Powered by Explorium
-
-This skill uses the [Explorium AgentSource API](https://explorium.ai) — 350M+ people, 80M+ companies, real-time firmographics, technographics, funding signals, and verified contact data.
-
-## Related Skills
+## Related skills in this series
 
 - [Account Contact Shortlist](https://github.com/haroExplorium/sales-skills-for-claude-code-account-contact-shortlist)
 - [Account Fit Rank](https://github.com/haroExplorium/sales-skills-for-claude-code-account-fit-rank)
@@ -50,4 +57,4 @@ This skill uses the [Explorium AgentSource API](https://explorium.ai) — 350M+ 
 
 ## License
 
-MIT — see [LICENSE](LICENSE)
+MIT
